@@ -1,0 +1,10 @@
+{
+  "name": "abrachat",
+  "description": "Conecta tu agente de código a Abrachat y le enseña a crear, probar y publicar tools para tus asistentes de WhatsApp, Instagram y web.",
+  "version": "1.0.0",
+  "author": { "name": "Abrachat", "url": "https://abrachat.ai" },
+  "homepage": "https://ai.abrachat.com/developers/tools",
+  "documentationUrl": "https://ai.abrachat.com/developers/tools",
+  "icon": "./assets/logo.svg",
+  "keywords": ["abrachat", "whatsapp", "mcp", "tools", "asistentes"]
+}

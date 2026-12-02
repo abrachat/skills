@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.abrachat/abrachat",
+  "title": "Abrachat",
+  "description": "Opera una cuenta de Abrachat: asistentes de IA para WhatsApp, Instagram y web. Conversaciones, agentes, campañas y tools.",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://ai.abrachat.com/mcp" }]
+}

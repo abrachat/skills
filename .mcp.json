@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "abrachat": { "type": "http", "url": "https://ai.abrachat.com/mcp" }
+  }
+}

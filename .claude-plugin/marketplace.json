@@ -1,0 +1,11 @@
+{
+  "name": "abrachat",
+  "owner": { "name": "Abrachat" },
+  "plugins": [
+    {
+      "name": "abrachat",
+      "source": "./",
+      "description": "MCP de Abrachat y la skill para construir tools de sus asistentes."
+    }
+  ]
+}
